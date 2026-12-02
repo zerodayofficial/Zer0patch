@@ -183,5 +183,166 @@
       }
     ],
     "coverFallback": "https://bfasset.costco-static.com/U447IH35/as/rm66bqxz69bc39wszfs9t7c/2028001-894__1?auto=webp&format=jpg"
+  },
+  {
+    "id": "PPSA15210_02.013.000",
+    "title": "Dragon Ball: Sparking! ZERO",
+    "titleId": "PPSA15210",
+    "platform": "PS5",
+    "version": "02.013.000",
+    "category": "Gameplay",
+    "categories": [
+      "Gameplay"
+    ],
+    "name": "20-option patch pack",
+    "description": "Offline single-player use only. Features are inferred from the option names in the supplied JSON; no runtime validation performed. Options labelled Permanent may change save data; back up your save before use. Scope of unlock options (base game versus additional content) has not been verified. Do not use in online matches.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://www.jbhifi.co.nz/cdn/shop/files/434155-Product-0-I-638917028485867044.jpg?v=1756111487",
+    "coverSource": "https://www.jbhifi.co.nz/products/playstation-5-dragon-ball-sparking-zero",
+    "download": "./patches/PPSA15210_02.013.000.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "Infinite Health P1",
+        "hint": "Restores or preserves player-one health.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Skill P1",
+        "hint": "Maintains player-one skill resources.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Sparking P1",
+        "hint": "Maintains player-one Sparking mode.",
+        "category": "Gameplay",
+        "writes": 6,
+        "changedWrites": 6
+      },
+      {
+        "name": "Infinite Summons",
+        "hint": "Removes the stated summon limit.",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Max Level 20",
+        "hint": "Sets the player level to 20.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Ultimate P1",
+        "hint": "Removes the stated ultimate attack limits for player one.",
+        "category": "Gameplay",
+        "writes": 14,
+        "changedWrites": 14
+      },
+      {
+        "name": "Easy CPU",
+        "hint": "Reduces CPU difficulty.",
+        "category": "Gameplay",
+        "writes": 5,
+        "changedWrites": 5
+      },
+      {
+        "name": "No Stun P1",
+        "hint": "Prevents player-one stun.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Zeni",
+        "hint": "Maintains or increases Zeni.",
+        "category": "Gameplay",
+        "writes": 3,
+        "changedWrites": 3
+      },
+      {
+        "name": "Ignore Hits P1",
+        "hint": "Makes player one ignore supported hits.",
+        "category": "Gameplay",
+        "writes": 4,
+        "changedWrites": 4
+      },
+      {
+        "name": "Unlock All Characters Permanent",
+        "hint": "Unlocks characters; marked permanent in the source.",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "One Hit Kill P1",
+        "hint": "Enables one-hit defeat of opponents in offline play.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Unlock All Battle BGM Permanent",
+        "hint": "Unlocks battle music; marked permanent in the source.",
+        "category": "Gameplay",
+        "writes": 3,
+        "changedWrites": 3
+      },
+      {
+        "name": "Instant Ki Charge P1",
+        "hint": "Accelerates player-one Ki charging.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "No Guard Break P1",
+        "hint": "Prevents player-one guard break.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Instant Lock-On P1",
+        "hint": "Accelerates player-one target lock-on.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Max Character Mastery 7 Stars Permanent V2",
+        "hint": "Sets character mastery to seven stars; marked permanent in the source.",
+        "category": "Gameplay",
+        "writes": 3,
+        "changedWrites": 3
+      },
+      {
+        "name": "Unlock All Episodes All Characters Permanent V2",
+        "hint": "Unlocks character episodes; marked permanent in the source.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "CPU No Guard V2",
+        "hint": "Disables supported CPU guard behaviour.",
+        "category": "Gameplay",
+        "writes": 6,
+        "changedWrites": 6
+      },
+      {
+        "name": "Infinite Character Switch",
+        "hint": "Removes the stated character-switch limit.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      }
+    ]
   }
 ]
