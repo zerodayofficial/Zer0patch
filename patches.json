@@ -344,5 +344,303 @@
         "changedWrites": 2
       }
     ]
+  },
+  {
+    "id": "PPSA09790_01.010.000",
+    "title": "Dragon Ball FighterZ",
+    "titleId": "PPSA09790",
+    "platform": "PS5",
+    "version": "01.010.000",
+    "category": "Gameplay",
+    "categories": [
+      "Gameplay"
+    ],
+    "name": "9-option patch pack",
+    "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
+    "author": "Zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://resources.sanborns.com.mx/imagenes-sanborns-ii/1200/722674130936.jpg",
+    "coverSource": "https://www.sanborns.com.mx/producto/431218/dragon-ball-fighterz-playstation-5",
+    "download": "./patches/PPSA09790_01.010.000.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "GOD MODE",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "INFINITE KI",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "INFINITE SPARKING",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 3,
+        "changedWrites": 3
+      },
+      {
+        "name": "INFINITE TIME",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "MAX PREMIUM Z COINS",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "MAX ZENI",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "ALL ITEMS",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "INFINITE ASSIST",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "ONE HIT KILL",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      }
+    ],
+    "format": "JSON"
+  },
+  {
+    "id": "PPSA20397_01.019.076",
+    "title": "Assassin's Creed Shadows",
+    "titleId": "PPSA20397",
+    "platform": "PS5",
+    "version": "01.019.076",
+    "category": "Performance",
+    "categories": [
+      "Performance"
+    ],
+    "name": "Quality FPS",
+    "description": "Quality FPS option for the specified game build. The supplied file does not establish a numeric frame-rate target or actual performance. Runtime not independently tested.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://www.studio.co.uk/images/imgzoom/92/92648382_xxl.jpg",
+    "coverSource": "https://www.studio.co.uk/ubisoft-assassins-creed-shadows-926483",
+    "download": "./patches/PPSA20397_01.019.076.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "Quality FPS",
+        "hint": "Quality FPS",
+        "category": "Performance",
+        "writes": 2,
+        "changedWrites": 2
+      }
+    ],
+    "format": "JSON"
+  },
+  {
+    "id": "PPSA01417_01.013.002",
+    "title": "Marvel's Spider-Man: Miles Morales",
+    "titleId": "PPSA01417",
+    "platform": "PS5",
+    "version": "01.013.002",
+    "category": "Gameplay",
+    "categories": [
+      "Gameplay"
+    ],
+    "name": "11-option patch pack",
+    "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://down-br.img.susercontent.com/file/8ef16b2502459ad174b0ea656d688998",
+    "coverSource": "https://shopee.com.br/Jogo-Marvel%27s-Spider-Man-Miles-Morales-Para-PS5-Midia-Fisica-Novo-Lacrado-Original-i.289826371.17722690052",
+    "download": "./patches/PPSA01417_01.013.002.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "Invincible / God Mode P1",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Infinite Ammo",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 4,
+        "changedWrites": 4
+      },
+      {
+        "name": "Infinite Finishers",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Mission Timer",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "One Hit Kill",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Venom",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "All Suits + Gear + Gadgets Unlocked & Purchasable",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 15,
+        "changedWrites": 15
+      },
+      {
+        "name": "Max Player Level 30",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 4,
+        "changedWrites": 4
+      },
+      {
+        "name": "Unlock All Skills / Abilities",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 4,
+        "changedWrites": 4
+      },
+      {
+        "name": "Max Skill Points 99",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "All Resources 9999 + Freeze",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 16,
+        "changedWrites": 16
+      }
+    ],
+    "format": "JSON"
+  },
+  {
+    "id": "PPSA01870_01.000.013",
+    "title": "Far Cry 6",
+    "titleId": "PPSA01870",
+    "platform": "PS5",
+    "version": "01.000.013",
+    "category": "Gameplay",
+    "categories": [
+      "Gameplay"
+    ],
+    "name": "9-option patch pack",
+    "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/2534/PMP00001687336/full_image-1.jpeg",
+    "coverSource": "https://simple.ripley.com.pe/juego-ps5-far-cry-6-pmp00001687336",
+    "download": "./patches/PPSA01870_01.000.013.shn",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "XP Multiplier x100",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Unlimited Stamina",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Fast Stamina Recovery",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Unlimited Oxygen",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Cannot Die / God Mode",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Unlimited Ammo - No Magazine Decrease",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Stackable Currency/Resources = 999 Frozen",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Unlimited Exterminador / Supremo",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Instant Supremo Recharge",
+        "hint": "",
+        "category": "Gameplay",
+        "writes": 3,
+        "changedWrites": 3
+      }
+    ],
+    "format": "SHN"
   }
 ]
