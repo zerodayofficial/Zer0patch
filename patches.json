@@ -169,8 +169,8 @@
     "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2216/6d18d35a8bdbc6614a47b5e2d661e9f959afabb8af7011f9.jpg",
-    "coverSource": "https://store.playstation.com/it-it/concept/10006560",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaoiz.jpg",
+    "coverSource": "https://ggdb.pro/game/007-first-light",
     "download": "./patches/PPSA11386_01.018.001.json",
     "process": "eboot.bin",
     "mods": [
@@ -181,6 +181,7 @@
         "writes": 3,
         "changedWrites": 2
       }
-    ]
+    ],
+    "coverFallback": "https://store-images.s-microsoft.com/image/apps.8071.14287567326939893.1fdb2217-3463-49e6-b44c-c16587b03bc8.d8033845-8141-4dc4-b49e-2a8e6749235d"
   }
 ]
