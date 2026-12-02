@@ -10,3 +10,9 @@
 
 /* Shared creator links */
 .zp-support{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}.zp-support .zp-social{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid #6f4aa8;border-radius:10px;background:linear-gradient(145deg,#21142f,#100d1c);color:#f6f4ff;box-shadow:0 0 12px #a64bfa24;text-decoration:none;font-size:13px;font-weight:650;transition:box-shadow .2s,border-color .2s,transform .2s}.zp-support .zp-social:hover{transform:translateY(-1px);border-color:#d36aff;box-shadow:0 0 16px #b75aff50;color:#fff}.zp-social svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.zp-social.x svg{fill:currentColor;stroke:none}.zp-social.kofi{color:#ffd6f7}.zp-side-support{padding:0 12px}.zp-side-support .zp-social{flex:1;white-space:nowrap;font-size:11px;padding:8px}.zp-side-support .zp-social svg{width:15px;height:15px}.zp-side-support .zp-support{gap:6px;margin:6px 0 12px}.zp-footer .zp-support,.foot .zp-support{justify-content:center}@media(max-width:700px){.zp-support .zp-social{min-height:44px}}@media(prefers-reduced-motion:reduce){.zp-support .zp-social{transition:none}.zp-support .zp-social:hover{transform:none}}
+
+/* Keep creator links visible above the sidebar artwork. */
+.zp-side-support{position:relative;z-index:2;flex-shrink:0;padding:12px 4px 4px}
+.zp-side-support .zp-support{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0 0 10px}
+.zp-side-support .zp-social{width:100%;flex:none;justify-content:flex-start;min-height:44px;padding:10px 12px;font-size:13px}
+.zp-side-support .zp-social svg{width:18px;height:18px}
