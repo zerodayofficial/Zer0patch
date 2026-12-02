@@ -1,1 +1,186 @@
-[]
+[
+  {
+    "id": "PPSA03671_01.001.005",
+    "title": "Marvel's Wolverine",
+    "titleId": "PPSA03671",
+    "platform": "PS5",
+    "version": "01.001.005",
+    "category": "Performance / Gameplay",
+    "categories": [
+      "Performance",
+      "Gameplay"
+    ],
+    "name": "8-option patch pack",
+    "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://i5.walmartimages.ca/asr/702ff8a5-142b-483e-947a-641d4e0c8334.4fc1e6b266ed001e02842f8a6888a024.jpeg",
+    "coverSource": "https://www.walmart.ca/en/ip/Marvel-s-Wolverine-PlayStation-5/6ZVU5P6HYP55",
+    "download": "./patches/PPSA03671_01.001.005.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "60 FPS (60 Hz)",
+        "hint": "60FPS",
+        "category": "Performance",
+        "writes": 5,
+        "changedWrites": 1
+      },
+      {
+        "name": "God Mode",
+        "hint": "Wolverine takes no normal damage.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "One Hit Kill - BotHealth runtime",
+        "hint": "Activate One Hit Kill",
+        "category": "Gameplay",
+        "writes": 5,
+        "changedWrites": 5
+      },
+      {
+        "name": "Infinite Item Charges",
+        "hint": "Prevents supported item and gadget charges from being consumed.",
+        "category": "Gameplay",
+        "writes": 1,
+        "changedWrites": 1
+      },
+      {
+        "name": "Max Resources / XP",
+        "hint": "Maxes supported resources, XP and player level. Disable after leveling up.",
+        "category": "Gameplay",
+        "writes": 20,
+        "changedWrites": 20
+      },
+      {
+        "name": "Infinite Rage",
+        "hint": "Keeps the Rage/Feral meter full.",
+        "category": "Gameplay",
+        "writes": 11,
+        "changedWrites": 11
+      },
+      {
+        "name": "Infinite Special Techniques",
+        "hint": "Removes cooldown from Special Techniques so they can be used repeatedly.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Unlock All Suits",
+        "hint": "UNLOCK ALL SUITS",
+        "category": "Gameplay",
+        "writes": 7,
+        "changedWrites": 7
+      }
+    ]
+  },
+  {
+    "id": "PPSA28183_01.006.038",
+    "title": "Assassin's Creed Black Flag Resynced",
+    "titleId": "PPSA28183",
+    "platform": "PS5",
+    "version": "01.006.038",
+    "category": "Gameplay / Performance",
+    "categories": [
+      "Gameplay",
+      "Performance"
+    ],
+    "name": "8-option patch pack",
+    "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://myshopville.com/cdn/shop/files/assassins-creed-black-flag-resynced-playstation-5-cover.jpg?v=1777493921&width=800",
+    "coverSource": "https://myshopville.com/products/assassins-creed-black-flag-resynced-playstation-5",
+    "download": "./patches/PPSA28183_01.006.038.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "God Mode / Invincible - Edward",
+        "hint": "God Mode",
+        "category": "Gameplay",
+        "writes": 7,
+        "changedWrites": 7
+      },
+      {
+        "name": "One Hit Kill",
+        "hint": "One Hit Kill",
+        "category": "Gameplay",
+        "writes": 18,
+        "changedWrites": 18
+      },
+      {
+        "name": "Stealth - Local Player Perception Immunity",
+        "hint": "Never Wanted",
+        "category": "Gameplay",
+        "writes": 8,
+        "changedWrites": 8
+      },
+      {
+        "name": "Infinite Oxygen - P1 native oxygen reserve",
+        "hint": "Infinite Oxygen",
+        "category": "Gameplay",
+        "writes": 9,
+        "changedWrites": 9
+      },
+      {
+        "name": "max/Infinite Reales/items/Ressources after buy/use/Spend",
+        "hint": "Max/infinite/resouce.",
+        "category": "Gameplay",
+        "writes": 2,
+        "changedWrites": 2
+      },
+      {
+        "name": "Infinite Jackdaw Ship HP P1",
+        "hint": "Infinite Jackdaw Ship HP P1",
+        "category": "Gameplay",
+        "writes": 9,
+        "changedWrites": 9
+      },
+      {
+        "name": "One Hit Kill Ships",
+        "hint": "One Hit Kill Ships.",
+        "category": "Gameplay",
+        "writes": 6,
+        "changedWrites": 6
+      },
+      {
+        "name": "Fidelity 60 FPS Target",
+        "hint": "patch 60 fps",
+        "category": "Performance",
+        "writes": 1,
+        "changedWrites": 1
+      }
+    ]
+  },
+  {
+    "id": "PPSA11386_01.018.001",
+    "title": "007 First Light",
+    "titleId": "PPSA11386",
+    "platform": "PS5",
+    "version": "01.018.001",
+    "category": "Performance",
+    "categories": [
+      "Performance"
+    ],
+    "name": "60 FPS patch",
+    "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
+    "author": "zer0day",
+    "updated": "2026-12-02",
+    "cover": "https://bfasset.costco-static.com/U447IH35/as/rm66bqxz69bc39wszfs9t7c/2028001-894__1?auto=webp&format=jpg",
+    "coverSource": "https://www.costco.ca/p/-/007-first-light-playstation-5/4000431020",
+    "download": "./patches/PPSA11386_01.018.001.json",
+    "process": "eboot.bin",
+    "mods": [
+      {
+        "name": "60fps",
+        "hint": "60fps",
+        "category": "Performance",
+        "writes": 3,
+        "changedWrites": 2
+      }
+    ]
+  }
+]
