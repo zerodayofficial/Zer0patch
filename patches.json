@@ -14,7 +14,7 @@
     "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://i5.walmartimages.ca/asr/702ff8a5-142b-483e-947a-641d4e0c8334.4fc1e6b266ed001e02842f8a6888a024.jpeg",
+    "cover": "./assets/covers/ppsa03671.svg",
     "coverSource": "https://www.walmart.ca/en/ip/Marvel-s-Wolverine-PlayStation-5/6ZVU5P6HYP55",
     "download": "./patches/PPSA03671_01.001.005.json",
     "process": "eboot.bin",
@@ -75,7 +75,8 @@
         "writes": 7,
         "changedWrites": 7
       }
-    ]
+    ],
+    "originalCoverUrl": "https://i5.walmartimages.ca/asr/702ff8a5-142b-483e-947a-641d4e0c8334.4fc1e6b266ed001e02842f8a6888a024.jpeg"
   },
   {
     "id": "PPSA28183_01.006.038",
@@ -92,7 +93,7 @@
     "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://myshopville.com/cdn/shop/files/assassins-creed-black-flag-resynced-playstation-5-cover.jpg?v=1777493921&width=800",
+    "cover": "./assets/covers/ppsa28183.svg",
     "coverSource": "https://myshopville.com/products/assassins-creed-black-flag-resynced-playstation-5",
     "download": "./patches/PPSA28183_01.006.038.json",
     "process": "eboot.bin",
@@ -153,7 +154,8 @@
         "writes": 1,
         "changedWrites": 1
       }
-    ]
+    ],
+    "originalCoverUrl": "https://myshopville.com/cdn/shop/files/assassins-creed-black-flag-resynced-playstation-5-cover.jpg?v=1777493921&width=800"
   },
   {
     "id": "PPSA11386_01.018.001",
@@ -169,7 +171,7 @@
     "description": "Offline single-player patch pack. Features are described by the supplied JSON; actual in-game behaviour and compatibility beyond this build have not been independently tested. A 60 FPS target does not guarantee a stable 60 FPS.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://crazythumbs.co.uk/cdn/shop/files/PS3_1024x1024%402x.webp?v=1757071054",
+    "cover": "./assets/covers/ppsa11386.svg",
     "coverSource": "https://crazythumbs.co.uk/products/007-first-light-ps5",
     "download": "./patches/PPSA11386_01.018.001.json",
     "process": "eboot.bin",
@@ -182,7 +184,8 @@
         "changedWrites": 2
       }
     ],
-    "coverFallback": "https://bfasset.costco-static.com/U447IH35/as/rm66bqxz69bc39wszfs9t7c/2028001-894__1?auto=webp&format=jpg"
+    "originalCoverUrl": "https://crazythumbs.co.uk/cdn/shop/files/PS3_1024x1024%402x.webp?v=1757071054",
+    "originalCoverFallbackUrl": "https://bfasset.costco-static.com/U447IH35/as/rm66bqxz69bc39wszfs9t7c/2028001-894__1?auto=webp&format=jpg"
   },
   {
     "id": "PPSA15210_02.013.000",
@@ -198,7 +201,7 @@
     "description": "Offline single-player use only. Features are inferred from the option names in the supplied JSON; no runtime validation performed. Options labelled Permanent may change save data; back up your save before use. Scope of unlock options (base game versus additional content) has not been verified. Do not use in online matches.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://www.jbhifi.co.nz/cdn/shop/files/434155-Product-0-I-638917028485867044.jpg?v=1756111487",
+    "cover": "./assets/covers/ppsa15210.svg",
     "coverSource": "https://www.jbhifi.co.nz/products/playstation-5-dragon-ball-sparking-zero",
     "download": "./patches/PPSA15210_02.013.000.json",
     "process": "eboot.bin",
@@ -343,7 +346,8 @@
         "writes": 2,
         "changedWrites": 2
       }
-    ]
+    ],
+    "originalCoverUrl": "https://www.jbhifi.co.nz/cdn/shop/files/434155-Product-0-I-638917028485867044.jpg?v=1756111487"
   },
   {
     "id": "PPSA09790_01.010.000",
@@ -359,7 +363,7 @@
     "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
     "author": "Zer0day",
     "updated": "2026-12-02",
-    "cover": "https://resources.sanborns.com.mx/imagenes-sanborns-ii/1200/722674130936.jpg",
+    "cover": "./assets/covers/ppsa09790.svg",
     "coverSource": "https://www.sanborns.com.mx/producto/431218/dragon-ball-fighterz-playstation-5",
     "download": "./patches/PPSA09790_01.010.000.json",
     "process": "eboot.bin",
@@ -428,7 +432,8 @@
         "changedWrites": 2
       }
     ],
-    "format": "JSON"
+    "format": "JSON",
+    "originalCoverUrl": "https://resources.sanborns.com.mx/imagenes-sanborns-ii/1200/722674130936.jpg"
   },
   {
     "id": "PPSA20397_01.019.076",
@@ -444,7 +449,7 @@
     "description": "Quality FPS option for the specified game build. The supplied file does not establish a numeric frame-rate target or actual performance. Runtime not independently tested.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://www.studio.co.uk/images/imgzoom/92/92648382_xxl.jpg",
+    "cover": "./assets/covers/ppsa20397.svg",
     "coverSource": "https://www.studio.co.uk/ubisoft-assassins-creed-shadows-926483",
     "download": "./patches/PPSA20397_01.019.076.json",
     "process": "eboot.bin",
@@ -457,7 +462,8 @@
         "changedWrites": 2
       }
     ],
-    "format": "JSON"
+    "format": "JSON",
+    "originalCoverUrl": "https://www.studio.co.uk/images/imgzoom/92/92648382_xxl.jpg"
   },
   {
     "id": "PPSA01417_01.013.002",
@@ -473,7 +479,7 @@
     "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://down-br.img.susercontent.com/file/8ef16b2502459ad174b0ea656d688998",
+    "cover": "./assets/covers/ppsa01417.svg",
     "coverSource": "https://shopee.com.br/Jogo-Marvel%27s-Spider-Man-Miles-Morales-Para-PS5-Midia-Fisica-Novo-Lacrado-Original-i.289826371.17722690052",
     "download": "./patches/PPSA01417_01.013.002.json",
     "process": "eboot.bin",
@@ -556,7 +562,8 @@
         "changedWrites": 16
       }
     ],
-    "format": "JSON"
+    "format": "JSON",
+    "originalCoverUrl": "https://down-br.img.susercontent.com/file/8ef16b2502459ad174b0ea656d688998"
   },
   {
     "id": "PPSA01870_01.000.013",
@@ -572,7 +579,7 @@
     "description": "Offline single-player patch pack. Features are listed as declared by the source file. Runtime behaviour and compatibility beyond this build have not been independently tested. Do not use in online matches.",
     "author": "zer0day",
     "updated": "2026-12-02",
-    "cover": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/2534/PMP00001687336/full_image-1.jpeg",
+    "cover": "./assets/covers/ppsa01870.svg",
     "coverSource": "https://simple.ripley.com.pe/juego-ps5-far-cry-6-pmp00001687336",
     "download": "./patches/PPSA01870_01.000.013.shn",
     "process": "eboot.bin",
@@ -641,6 +648,7 @@
         "changedWrites": 3
       }
     ],
-    "format": "SHN"
+    "format": "SHN",
+    "originalCoverUrl": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/2534/PMP00001687336/full_image-1.jpeg"
   }
 ]
